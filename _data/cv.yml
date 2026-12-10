@@ -139,7 +139,7 @@ cv:
           - S. Chakraborty
           - F. De la Torre
 
-        publisher: 19th European Conference on Computer Vision (ECCV)
+        publisher: "19th European Conference on Computer Vision (ECCV)"
         releaseDate: 2026
         url: https://link.springer.com/chapter/10.1007/978-3-032-37152-2_15
         summary:
@@ -154,7 +154,7 @@ cv:
           - F. De la Torre
           - J. Hodgins
 
-        publisher: 2025 IEEE International Conference on Image Processing (ICIP)
+        publisher: "IEEE International Conference on Image Processing (ICIP)"
         releaseDate: 2025
         url: https://ieeexplore.ieee.org/abstract/document/11084759
         summary:
@@ -217,7 +217,7 @@ cv:
           - Fernando De La Torre
           - Jessica Hodgins
 
-        publisher: "Sensors, 2020"
+        publisher: "Sensors (MDPI)"
         releaseDate: 2020
         url: https://www.mdpi.com/1424-8220/20/20/5817
         summary:
@@ -258,7 +258,7 @@ cv:
           - F. De la Torre
           - J. Hodgins
 
-        publisher: "2018 IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies, in CHASE ’18"
+        publisher: "IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)"
         releaseDate: 2018
         url: https://ieeexplore.ieee.org/document/8648666
         summary:
