@@ -131,18 +131,18 @@ cv:
       - title: Diagnosing Aerial-View Object Detectors with Foundational Image Generative Models
         authors:
           - S. Panev
-          - Minhyek Jeon
-          - Vaishnavi Khindkar
-          - Ahish Deshpande
-          - Celso M. Melo
-          - Shuowen Hu
-          - Shayok Chakraborty
-          - Fernando Torre
+          - M. Jeon
+          - V. Khindkar
+          - A. Deshpande
+          - C. M. Melo
+          - S. Hu
+          - S. Chakraborty
+          - F. De la Torre
 
         publisher: 19th European Conference on Computer Vision (ECCV)
         releaseDate: 2026
         url: https://link.springer.com/chapter/10.1007/978-3-032-37152-2_15
-        summary: Recent advances in large-scale image generative models enable photorealistic scene synthesis with controllable attributes. Beyond data augmentation, their potential as diagnostic tools for trained vision systems remains unexplored in the aerial and remote sensing domains. We introduce a synthetic diagnostic framework for aerial-view vehicle detection that combines text-guided generation, attribute-controlled editing, and automated attribute verification to construct a controllable synthetic testbed.  This enables fine-grained evaluation of pretrained detectors under diverse scene types and environmental conditions that are difficult to isolate in real datasets. Across three detection architectures and three real aerial datasets, synthetic scene-wise performance trends closely match real-world weaknesses.  Guided by these diagnostics, targeted supplementation with small real datasets from the identified weak categories yields improvements of up to 13% AP50 while requiring substantially fewer additional samples than non-targeted augmentation. Our results show that controlled synthetic probing can predict real-domain performance gaps and guide efficient data collection. The proposed diagnostic framework is modular and can incorporate alternative generative or vision-language models as capabilities evolve. Our code and datasets are available here https://humansensinglab.github.io/AVODDiag/
+        summary:
 
       - title: Texture- and Shape-Based Adversarial Attacks for Overhead Image Vehicle Detection
         authors:
@@ -151,8 +151,8 @@ cv:
           - E. Kim
           - S. Panev
           - C. de Melo
-          - F. D. la Torre
-          - Jessica K. Hodgins
+          - F. De la Torre
+          - J. Hodgins
 
         publisher: 2025 IEEE International Conference on Image Processing (ICIP)
         releaseDate: 2025
@@ -166,7 +166,7 @@ cv:
           - C. de Melo
           - S. Chakraborty
           - J. Hodgins
-          - F. D. la Torre
+          - F. De la Torre
 
         publisher: "Synthetic Data for Artificial Intelligence and Machine Learning: Tools, Techniques, and Applications III (SPIE)"
         releaseDate: 2025
@@ -182,7 +182,7 @@ cv:
           - C. de Melo
           - S. Hu
           - S. Chakraborty
-          - F. D. la Torre
+          - F. De la Torre
 
         publisher: "IEEE/CVF International Conference on Computer Vision (ICCV)"
         releaseDate: 2025
@@ -196,7 +196,7 @@ cv:
           - S. A. S. Namburu
           - D. Nikolova
           - C. de Melo
-          - F. D. la Torre
+          - F. De la Torre
           - J. Hodgins
 
         publisher: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
@@ -255,7 +255,7 @@ cv:
           - G. Tabor
           - K. Stebbins
           - A. Whitford
-          - F. D. la Torre
+          - F. De la Torre
           - J. Hodgins
 
         publisher: "2018 IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies, in CHASE ’18"
